@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Generated pipeline artifacts & local data
+data/
+models/
+reports/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
